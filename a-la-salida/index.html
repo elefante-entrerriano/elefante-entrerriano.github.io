@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>A la salida</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; }
+  /* The game is in the middle, if there is room for the logo at its left */
+  body { display: grid; grid-template-columns: minmax(max-content, 1fr) auto minmax(0, 1fr); align-items: center; }
+  #logo { margin: 0; padding: 0 2em; justify-self: center; font: 12px/0.92 "Courier New", Courier, monospace; user-select: none; }
+  /* Solid letters, without gaps between the lines. The light blue is the one of the flag (IRAM-DEF D 7677) */
+  #logo b { background: currentColor; font-weight: normal; }
+  #logo .sky { color: #75aadb; }
+  #logo .white { color: #fff; }
+  #screen { grid-column: 2; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<pre id="logo" role="img" aria-label="A la salida">
+<span class="sky">    <b>███</b>
+   <b>█████</b>
+  <b>███</b> <b>███</b>
+ <b>███</b>   <b>███</b>
+ <b>█████████</b>
+<b>███</b>     <b>███</b>
+<b>███</b>     <b>███</b></span>
+
+<span class="sky"><b>███</b>              <b>███</b>
+<b>███</b>             <b>█████</b>
+<b>███</b>            <b>███</b> <b>███</b>
+<b>███</b>           <b>███</b>   <b>███</b>
+<b>███</b>           <b>█████████</b>
+<b>███</b>          <b>███</b>     <b>███</b>
+<b>███████████</b>  <b>███</b>     <b>███</b></span>
+
+<span class="white">  <b>███████</b>        <b>███</b>
+<b>███</b>     <b>███</b>     <b>█████</b>
+<b>███</b>            <b>███</b> <b>███</b>
+  <b>███████</b>     <b>███</b>   <b>███</b>
+        <b>███</b>   <b>█████████</b>
+<b>███</b>     <b>███</b>  <b>███</b>     <b>███</b>
+  <b>███████</b>    <b>███</b>     <b>███</b></span>
+
+<span class="white"><b>███</b>          <b>███████████</b>
+<b>███</b>              <b>███</b>
+<b>███</b>              <b>███</b>
+<b>███</b>              <b>███</b>
+<b>███</b>              <b>███</b>
+<b>███</b>              <b>███</b>
+<b>███████████</b>  <b>███████████</b></span>
+
+<span class="sky"><b>████████</b>         <b>███</b>
+<b>███</b>    <b>███</b>      <b>█████</b>
+<b>███</b>     <b>███</b>    <b>███</b> <b>███</b>
+<b>███</b>     <b>███</b>   <b>███</b>   <b>███</b>
+<b>███</b>     <b>███</b>   <b>█████████</b>
+<b>███</b>    <b>███</b>   <b>███</b>     <b>███</b>
+<b>████████</b>     <b>███</b>     <b>███</b></span>
+</pre>
+<div id="screen"></div>
+<script src="palette.js"></script>
+<script src="fonts/cp437.js"></script>
+<script src="ascii.js"></script>
+<script src="photos.js"></script>
+<script src="stages.js"></script>
+<script src="fighters.js"></script>
+<script src="roster.js"></script>
+<script src="frases.js"></script>
+<script src="latin.js"></script>
+<script src="fight.js"></script>
+<script src="scene.js"></script>
+<script src="input.js"></script>
+<script src="sounds.js"></script>
+<script src="music.js"></script>
+<script src="game.js"></script>
+<script>
+  run_game(document.getElementById('screen'), document.getElementById('logo'));
+</script>
+</body>
+</html>
