@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>civ</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #000;
+  }
+  body {
+    display: flex;
+  }
+  /* Centered, and scrollable when zoomed in beyond the window */
+  canvas {
+    display: block;
+    margin: auto;
+    flex: none;
+  }
+  noscript {
+    color: #ccc;
+    font-family: monospace;
+  }
+</style>
+</head>
+<body>
+<canvas id="screen"></canvas>
+<noscript>This game needs JavaScript.</noscript>
+<script src="js/font.js"></script>
+<script src="js/tables.js"></script>
+<script src="js/rules.js"></script>
+<script src="js/map.js"></script>
+<script src="js/economy.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/screen.js"></script>
+<script src="js/music.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/views.js"></script>
+<script src="js/powergraph.js"></script>
+<script src="js/help.js"></script>
+<script>
+  UI.init(document.getElementById('screen'));
+</script>
+</body>
+</html>
